@@ -1,0 +1,14 @@
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\bin\Debug\net10.0\C#_Employee_Management_System.exe
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\bin\Debug\net10.0\C#_Employee_Management_System.deps.json
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\bin\Debug\net10.0\C#_Employee_Management_System.runtimeconfig.json
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\bin\Debug\net10.0\C#_Employee_Management_System.dll
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\bin\Debug\net10.0\C#_Employee_Management_System.pdb
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\obj\Debug\net10.0\C#_Employee_Management_System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\obj\Debug\net10.0\C#_Employee_Management_System.AssemblyInfoInputs.cache
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\obj\Debug\net10.0\C#_Employee_Management_System.AssemblyInfo.cs
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\obj\Debug\net10.0\C#_Employee_Management_System.csproj.CoreCompileInputs.cache
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\obj\Debug\net10.0\C#_Employee_Management_System.dll
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\obj\Debug\net10.0\refint\C#_Employee_Management_System.dll
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\obj\Debug\net10.0\C#_Employee_Management_System.pdb
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\obj\Debug\net10.0\C#_Employee_Management_System.genruntimeconfig.cache
+C:\Users\prana\OneDrive\Documents\GitHub\C#_Employee_Management_System\obj\Debug\net10.0\ref\C#_Employee_Management_System.dll
